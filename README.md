@@ -10,51 +10,54 @@ I'm a Computer Science Engineering student passionate about programming, softwar
 - 💻 Practicing Data Structures & Algorithms
 - 🚀 Improving my programming and problem-solving skills
 - 🎯 Exploring Software Engineering, AI and Data Science
-- 📫 Email: [badgujarmohit07@gmail.com](mailto:badgujarmohit07@gmail.com)
+- 📫 Email: [badgujarmohit07@gmail.com](mailto\:badgujarmohit07@gmail.com)
 
 ---
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mohit-badgujar-53342a390)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef)](https://www.codechef.com/users/rcpit26185149)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/mohit_badgujar)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](mailto:badgujarmohit07@gmail.com)
+
+
+\
+
 
 ---
 
 ## 💻 Languages and Tools
 
-![My Skills](https://skillicons.dev/icons?i=c,html,css,js,react,git,github,vscode)
+\<table> \<tr> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=c](https://skillicons.dev/icons?i=c)" width="45"/>\<br>C \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="45"/>\<br>HTML5 \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="45"/>\<br>CSS3 \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="45"/>\<br>JavaScript \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="45"/>\<br>React \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="45"/>\<br>Git \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45"/>\<br>GitHub \</td> \<td align="center" width="100"> \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="45"/>\<br>VS Code \</td> \</tr> \</table>
 
 ---
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohitbadgujar07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+\<p align="center"> \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=mohitbadgujar07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mohitbadgujar07\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" /> \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohitbadgujar07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitbadgujar07\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitbadgujar07&layout=compact&theme=tokyonight&hide_border=true)
-
-![Total Stars](https://img.shields.io/github/stars/mohitbadgujar07?style=for-the-badge&label=Total%20Stars)
-![Followers](https://img.shields.io/github/followers/mohitbadgujar07?style=for-the-badge&label=Followers)
+\<p align="center"> \<img src="[https://img.shields.io/github/stars/mohitbadgujar07?style=for-the-badge&label=Total%20Stars](https://img.shields.io/github/stars/mohitbadgujar07?style=for-the-badge\&label=Total%20Stars)" /> \<img src="[https://img.shields.io/github/followers/mohitbadgujar07?style=for-the-badge&label=Followers](https://img.shields.io/github/followers/mohitbadgujar07?style=for-the-badge\&label=Followers)" /> \</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohitbadgujar07&theme=tokyonight&hide_border=true)
+\<p align="center">
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=mohitbadgujar07&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mohitbadgujar07\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 📈 Contribution Activity Graph
 
-![Contribution Graph](https://ghchart.rshah.org/0e75b6/mohitbadgujar07)
+
 
 ---
 
 ## 🏆 CodeChef Solutions
 
-[![CodeChef Solutions](https://img.shields.io/badge/CodeChef-Solutions-brown?style=for-the-badge&logo=codechef)](https://github.com/mohitbadgujar07/CodeChef-Solutions)
+\<p align="center">
+\<a href="[https://github.com/mohitbadgujar07/CodeChef-Solutions](https://github.com/mohitbadgujar07/CodeChef-Solutions)">
+\<img src="[https://img.shields.io/badge/CodeChef-Solutions-brown?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-Solutions-brown?style=for-the-badge\&logo=codechef)" />
+\</a>
+\</p>
 
 A collection of my CodeChef problem-solving solutions, documenting my programming practice, logical thinking, and continuous improvement.
 
@@ -76,10 +79,16 @@ A collection of my CodeChef problem-solving solutions, documenting my programmin
 
 ## 👀 Profile Visitors
 
-![Profile Views](https://komarev.com/ghpvc/?username=mohitbadgujar07&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
+\<p align="center">
+\<img src="[https://komarev.com/ghpvc/?username=mohitbadgujar07&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=mohitbadgujar07\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" />
+\</p>
 
 ---
 
-### 💻 Code. Learn. Build. Repeat.
+\<p align="center">
+\<b>Code. Learn. Build. Repeat.\</b>
 
-**Thanks for visiting my GitHub profile!** 🚀
+Thanks for visiting my GitHub profile! 🚀
+
+\</p>
+
