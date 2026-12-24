@@ -52,17 +52,7 @@ I'm a Computer Science Engineering student passionate about programming, softwar
 
 ---
 
-## 📈 Contribution Activity Graph
 
-![Contribution Graph](https://ghchart.rshah.org/0e75b6/mohitbadgujar07)
-
----
-
-## 🏆 CodeChef Solutions
-
-[![CodeChef Solutions](https://img.shields.io/badge/CodeChef-Solutions-brown?style=for-the-badge&logo=codechef)](https://github.com/mohitbadgujar07/CodeChef-Solutions)
-
-A collection of my CodeChef problem-solving solutions, documenting my programming practice, logical thinking, and continuous improvement.
 
 **Languages:** C | JavaScript
 
