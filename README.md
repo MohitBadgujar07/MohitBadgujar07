@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Mohit Badgujar
 
 ### Computer Science Engineering Student | Aspiring Software Developer
@@ -37,22 +38,27 @@ I'm a Computer Science Engineering student passionate about programming, softwar
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohitbadgujar07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mohitbadgujar07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitbadgujar07&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitbadgujar07&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Stars](https://img.shields.io/github/stars/mohitbadgujar07?style=for-the-badge&label=Total%20Stars)
-![GitHub Followers](https://img.shields.io/github/followers/mohitbadgujar07?style=for-the-badge&label=Followers)
-
----
-
-## 🔥 Contribution Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohitbadgujar07&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://img.shields.io/github/stars/mohitbadgujar07?style=for-the-badge&label=Total%20Stars" />
+  <img src="https://img.shields.io/github/followers/mohitbadgujar07?style=for-the-badge&label=Followers" />
+</p>
 
 ---
 
+## 🔥 GitHub Contribution Streak
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mohitbadgujar07&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 💻 Coding Profiles
 
 **Languages:** C | JavaScript
 
