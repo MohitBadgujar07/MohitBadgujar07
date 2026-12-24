@@ -58,13 +58,7 @@ I'm a Computer Science Engineering student passionate about programming, softwar
 
 ---
 
-## 💻 Coding Profiles
 
-**Languages:** C | JavaScript
-
-📂 [Explore CodeChef Solutions Repository](https://github.com/mohitbadgujar07/CodeChef-Solutions)
-
----
 
 ## 🎯 Currently Exploring
 
